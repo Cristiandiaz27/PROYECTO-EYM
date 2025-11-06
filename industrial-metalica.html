@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo - AirControl</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/Copilot_20251105_180242.png" type="image/x-icon">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="images/LOGO3.png" alt="Logo AirControl">
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="nosotros.html">Quiénes Somos</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="#contacto" class="cta">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+<!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20m%C3%A1s%20info%20sobre%20extractores%20AirControl"
+class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contáctanos por WhatsApp">
+    <img src="images/WhatsApp_Logo_PNG_Sem_Fundo_Transparente.png" alt="Icono de WhatsApp">
+    <span class="whatsapp-text">Dudas e inquietudes</span>
+  </a>
+
+<h2 class="titulo-linea">Línea Metálica Industrial</h2>
+<main class="producto-horizontal">
+
+  <div class="columna-imagen">
+    <img src="images/industrial metalico.jpg" alt="Extractor TecnoAire">
+    <div class="selector-modelo">
+      <label for="modelo">Selecciona el modelo:</label>
+      <select id="modelo" onchange="cambiarFicha()">
+        <option value="EM50AM">EM50AM - 20" 50 cm</option>
+        <option value="EM45AM">EM45AM - 18" 45 cm</option>
+        <option value="EM43AM">EM43AM - 17" 43 cm</option>
+        <option value="EM40AM">EM40AM - 16" 40 cm</option>
+        <option value="EM38AM">EM38AM - 15" 38 cm</option>
+        <option value="EM35AM">EM35AM - 14" 35 cm</option>
+        <option value="EM31AM">EM31AM - 12" 31 cm</option>
+        <option value="EM27AM">EM27AM - 10" 26 cm</option>
+
+      </select>
+    </div>
+  </div>
+
+  <div class="columna-ficha">
+    <div id="ficha-tecnica" class="ficha-card"></div>
+  </div>
+</main>
+
+
+<script>
+  const fichas = {
+    EM50AM: `
+      <div class="ficha-card">
+    <h3>Extractor EM50AM</h3>
+<ul>
+  <li><strong>Material:</strong> Metálico</li>
+  <li><strong>Pulgadas:</strong> 20"</li>
+  <li><strong>Diámetro:</strong> 50 cm</li>
+  <li><strong>Potencia:</strong> 1 HP</li>
+  <li><strong>Caudal:</strong> 1.200 m³/h</li>
+  <li><strong>Amperios:</strong> 5 A</li>
+  <li><strong>Voltaje:</strong> 220 VAC trifásico</li>
+</ul>
+<div class="precio"> $1´300.000 COP</div>
+<a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM50AM" class="boton-compra">Comprar ahora</a>
+
+      </div>
+    `,
+    EM45AM: `
+      <div class="ficha-card">
+        <h3>Extractor EM45AM</h3>
+<ul>
+  <li><strong>Material:</strong> Metálico</li>
+  <li><strong>Pulgadas:</strong> 18"</li>
+  <li><strong>Diámetro:</strong> 45 cm</li>
+  <li><strong>Potencia:</strong> 1/3 HP</li>
+  <li><strong>Caudal:</strong> 1.100 m³/h</li>
+  <li><strong>Amperios:</strong> 5 A</li>
+  <li><strong>Voltaje:</strong> 220 VAC trifásico</li>
+</ul>
+<div class="precio"> $1´120.000 COP</div>
+        <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM45AM" class="boton-compra">Comprar ahora</a>
+      </div>
+    `,
+    EM43AM: `
+  <div class="ficha-card">
+    <h3>Extractor EM43AM</h3>
+<ul>
+  <li><strong>Material:</strong> Metálico</li>
+  <li><strong>Pulgadas:</strong> 17"</li>
+  <li><strong>Diámetro:</strong> 43 cm</li>
+  <li><strong>Potencia:</strong> 1/8 HP</li>
+  <li><strong>Caudal:</strong> 655 m³/h</li>
+  <li><strong>Amperios:</strong> 1,6 A</li>
+</ul>
+<div class="precio"> $460.000 COP</div>
+    <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM43AM" class="boton-compra">Comprar ahora</a>
+  </div>
+`,
+    EM40AM: `
+  <div class="ficha-card">
+    <h3>Extractor EM40AM</h3>
+<ul>
+  <li><strong>Material:</strong> Metálico</li>
+  <li><strong>Pulgadas:</strong> 16"</li>
+  <li><strong>Diámetro:</strong> 40 cm</li>
+  <li><strong>Potencia:</strong> 1/8 HP</li>
+  <li><strong>Caudal:</strong> 630 m³/h</li>
+  <li><strong>Amperios:</strong> 1,6 A</li>
+</ul>
+<div class="precio"> $445.000 COP</div>
+    <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM40AM" class="boton-compra">Comprar ahora</a>
+    `,
+    EM38AM: `
+  <div class="ficha-card">
+    <h3>Extractor EM38AM</h3>
+<ul>
+  <li><strong>Material:</strong> Metálico</li>
+  <li><strong>Pulgadas:</strong> 15"</li>
+  <li><strong>Diámetro:</strong> 38 cm</li>
+  <li><strong>Potencia:</strong> 1/8 HP</li>
+  <li><strong>Caudal:</strong> 605 m³/h</li>
+  <li><strong>Amperios:</strong> 1,6 A</li
+</ul>>
+<div class="precio"> $435.000 COP</div>
+    <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM38AM" class="boton-compra">Comprar ahora</a>
+`,
+    EM35AM: `
+  <div class="ficha-card">
+    <h3>Extractor EM35AM</h3>
+<ul>
+  <li><strong>Material:</strong> Metálico</li>
+  <li><strong>Pulgadas:</strong> 14"</li>
+  <li><strong>Diámetro:</strong> 35 cm</li>
+  <li><strong>Potencia:</strong> 1/8 HP</li>
+  <li><strong>Caudal:</strong> 580 m³/h</li>
+  <li><strong>Amperios:</strong> 1,5 A</li>
+</ul>
+<div class="precio"> $425.000 COP</div>
+    <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM35AM" class="boton-compra">Comprar ahora</a>
+`,
+    EM31AM: `
+  <div class="ficha-card">
+    <h3>Extractor EM31AM</h3>
+<ul>
+  <li><strong>Material:</strong> Metálico</li>
+  <li><strong>Pulgadas:</strong> 12"</li>
+  <li><strong>Diámetro:</strong> 31 cm</li>
+  <li><strong>Potencia:</strong> 1/8 HP</li>
+  <li><strong>Caudal:</strong> 580 m³/h</li>
+  <li><strong>Amperios:</strong> 1,4 A</li>
+</ul>
+<div class="precio"> $410.000 COP</div>
+    <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM31AM" class="boton-compra">Comprar ahora</a>
+`,
+    EM27AM: `
+  <div class="ficha-card">
+    <h3>Extractor EM27AM</h3>
+<ul>
+  <li><strong>Material:</strong> Metálico</li>
+  <li><strong>Pulgadas:</strong> 10"</li>
+  <li><strong>Diámetro:</strong> 26 cm</li>
+  <li><strong>Potencia:</strong> 1/8 HP</li>
+  <li><strong>Caudal:</strong> 410 m³/h</li>
+  <li><strong>Amperios:</strong> 1,4 A</li>
+</ul>
+<div class="precio"> $395.000 COP</div>
+    <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM27AM" class="boton-compra">Comprar ahora</a>
+
+`,
+  };
+
+  function cambiarFicha() {
+    const modelo = document.getElementById("modelo").value;
+    document.getElementById("ficha-tecnica").innerHTML = fichas[modelo];
+  }
+
+  window.addEventListener("DOMContentLoaded", cambiarFicha);
+</script>
+
+
+</body>
+<!-- Pie de página -->
+
+<footer class="footer-mini">
+  <p>
+    📞 (601) 802 41 18 – 802 40 97 &nbsp; | &nbsp;
+    📱 (+57) 321 496 41 69 – 310 883 3288 &nbsp; | &nbsp;
+    📧 <a href="mailto:gerencia@extractoreseym.com">gerencia@extractoreseym.com</a> &nbsp; | &nbsp;
+    📍 Cra 41 Nº 5A–59, Bogotá D.C.
+  </p>
+</footer>
+
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo - AirControl</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="images/Copilot_20251105_180242.png" type="image/x-icon"><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="images/LOGO3.png" alt="Logo AirControl">
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="nosotros.html">Quiénes Somos</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="#contacto" class="cta">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+   <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20m%C3%A1s%20info%20sobre%20extractores%20AirControl"
+     class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contáctanos por WhatsApp">
+    <img src="images/WhatsApp_Logo_PNG_Sem_Fundo_Transparente.png" alt="Icono de WhatsApp">
+    <span class="whatsapp-text">Dudas e inquietudes</span>
+  </a>
+<h2 class="titulo-linea">Línea Semi-Industrial Metálica</h2>
+ <main class="producto-horizontal">
+  <div class="columna-imagen">
+    <img src="images/Extractor-Semi-Industrial-12-EM31-Motor-Abierto-Aspa-metalica-EMtrasera.jpg" alt="Extractor TecnoAire">
+    <div class="selector-modelo">
+      <label for="modelo">Selecciona el modelo:</label>
+      <select id="modelo" onchange="cambiarFicha()">
+        <option value="EM31">EM31 - 12" 31 cm</option>
+        <option value="EM27">EM27 - 10" 27 cm</option>
+        <option value="EM21">EM21 - 8" 21 cm</option>
+        <option value="EM18">EM18 - 7" 18 cm</option>
+
+      </select>
+    </div>
+  </div>
+
+  <div class="columna-ficha">
+    <div id="ficha-tecnica" class="ficha-card"></div>
+  </div>
+</main>
+
+
+<script>
+  const fichas = {
+    EM31: `
+  <div class="ficha-card">
+        <h3>Extractor EM31</h3>
+        <ul>
+          <li><strong>Material:</strong> Metálico</li>
+          <li><strong>Pulgadas:</strong> 6"</li>
+          <li><strong>Diámetro:</strong> 31 cm</li>
+          <li><strong>Potencia:</strong> 34 W</li>
+          <li><strong>Caudal:</strong> 450 m3/h</li>
+          <li><strong>Amperios:</strong> 1,2 A</li>
+        </ul>
+        <div class="precio"> $245.000 COP</div>
+        <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM31" class="boton-compra">Comprar ahora</a>
+    `,
+    EM27: `
+      <div class="ficha-card">
+        <h3>Extractor EM27</h3>
+        <ul>
+          <li><strong>Material:</strong> Metálico</li>
+          <li><strong>Pulgadas:</strong> 10"</li>
+          <li><strong>Diámetro:</strong> 27 cm</li>
+          <li><strong>Potencia:</strong> 18 W</li>
+          <li><strong>Caudal:</strong> 350 m3/h</li>
+          <li><strong>Amperios:</strong> 1,0 A</li>
+        <div class="precio"> $220.000 COP</div>
+        <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM27" class="boton-compra">Comprar ahora</a>
+    `,
+    EM21: `
+      <div class="ficha-card">
+        <h3>Extractor EM21</h3>
+        <ul>
+          <li><strong>Material:</strong> Metálico</li>
+          <li><strong>Pulgadas:</strong> 8"</li>
+          <li><strong>Diámetro:</strong> 21 cm</li>
+          <li><strong>Potencia:</strong> 14 W</li>
+          <li><strong>Caudal:</strong> 280 m3/h</li>
+          <li><strong>Amperios:</strong> 0,9 A</li>
+        <div class="precio"> $175.000 COP</div>
+        <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM21" class="boton-compra">Comprar ahora</a>
+    `,
+    EM18: `
+      <div class="ficha-card">
+        <h3>Extractor EM18</h3>
+        <ul>
+          <li><strong>Material:</strong> Metálico</li>
+          <li><strong>Pulgadas:</strong> 7"</li>
+          <li><strong>Diámetro:</strong> 18 cm</li>
+          <li><strong>Potencia:</strong> 12 W</li>
+          <li><strong>Caudal:</strong> 250 m3/h</li>
+          <li><strong>Amperios:</strong> 0,7 A</li>
+        </ul>
+        <div class="precio"> $145.000 COP</div>
+        <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM18" class="boton-compra">Comprar ahora</a>
+      </div>
+    `,
+
+  };
+
+  function cambiarFicha() {
+    const modelo = document.getElementById("modelo").value;
+    document.getElementById("ficha-tecnica").innerHTML = fichas[modelo];
+  }
+
+  window.addEventListener("DOMContentLoaded", cambiarFicha);
+</script>
+
+
+</body>
+<!-- Pie de página -->
+
+<footer class="footer-mini">
+  <p>
+    📞 (601) 802 41 18 – 802 40 97 &nbsp; | &nbsp;
+    📱 (+57) 321 496 41 69 – 310 883 3288 &nbsp; | &nbsp;
+    📧 <a href="mailto:gerencia@extractoreseym.com">gerencia@extractoreseym.com</a> &nbsp; | &nbsp;
+    📍 Cra 41 Nº 5A–59, Bogotá D.C.
+  </p>
+</footer>
+
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo - AirControl</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/Copilot_20251105_180242.png" type="image/x-icon">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="images/LOGO3.png" alt="Logo AirControl">
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="nosotros.html">Quiénes Somos</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="#contacto" class="cta">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+   <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20m%C3%A1s%20info%20sobre%20extractores%20AirControl"
+     class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contáctanos por WhatsApp">
+    <img src="images/WhatsApp_Logo_PNG_Sem_Fundo_Transparente.png" alt="Icono de WhatsApp">
+    <span class="whatsapp-text">Dudas e inquietudes</span>
+  </a>
+<h2 class="titulo-linea">Línea Plástica Industrial</h2>
+ <main class="producto-horizontal">
+  <div class="columna-imagen">
+    <img src="images/plastico industrial.jpg" alt="Extractor TecnoAire">
+    <div class="selector-modelo">
+      <label for="modelo">Selecciona el modelo:</label>
+      <select id="modelo" onchange="cambiarFicha()">
+        <option value="EM43AP">EM43AP - 17" 43 cm</option>
+        <option value="EM1215">EM1215 - 4" 15x15</option>
+        <option value="EM1220">EM1220 - 4" 20 x 20</option>
+        
+      </select>
+    </div>
+  </div>
+
+  <div class="columna-ficha">
+    <div id="ficha-tecnica" class="ficha-card"></div>
+  </div>
+</main>
+
+
+<script>
+  const fichas = {
+    EM43AP: `
+      <div class="ficha-card">
+        <h3>Extractor EM43AP</h3>
+        <ul>
+          <li><strong>Material:</strong> Plástico</li>
+          <li><strong>Pulgadas:</strong> 17"</li>
+          <li><strong>Diámetro:</strong> 43 cm</li>
+          <li><strong>Potencia:</strong> 1/8 HP</li>
+          <li><strong>Caudal:</strong> 810 m³/h</li>
+          <li><strong>Amperios:</strong> 1,6 A</li>
+          <li><strong>Observaciones:</strong> Dámper trasero que impide el paso del aire cuando está apagado.</li>
+        </ul>
+        <div class="precio"> $490.000 COP</div>
+        <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM43AP" class="boton-compra">Comprar ahora</a>
+
+      </div>
+    `,
+    EM1215: `
+      <div class="ficha-card">
+        <h3>Extractor EM1215</h3>
+        <ul>
+          <li><strong>Material:</strong> Plástico</li>
+          <li><strong>Pulgadas:</strong> 4" (15x15)</li>
+          <li><strong>Diámetro:</strong> 10 cm</li>
+          <li><strong>Potencia:</strong> 12 W</li>
+          <li><strong>Caudal:</strong> 140 m³/h</li>
+          <li><strong>Amperios:</strong> 0,5 A</li>
+          <li><strong>Observaciones:</strong> Dámper trasero que impide el paso del aire cuando está apagado.</li>
+        </ul>
+        <div class="precio"> $80.000 COP</div>
+        <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM1215" class="boton-compra">Comprar ahora</a>
+      </div>
+    `,
+    EM1220: `
+  <div class="ficha-card">
+    <h3>Extractor EM1220</h3>
+    <ul>
+      <li><strong>Material:</strong> Plástico</li>
+      <li><strong>Pulgadas:</strong> 4" (20x20)</li>
+      <li><strong>Diámetro:</strong> 10 cm</li>
+      <li><strong>Potencia:</strong> 12 W</li>
+      <li><strong>Caudal:</strong> 140 m³/h</li>
+      <li><strong>Amperios:</strong> 0,5 A</li>
+      <li><strong>Observaciones:</strong> Dámper o compuertas en la parte trasera que impiden el paso del aire cuando el equipo está apagado.</li>
+    </ul>
+    <div class="precio"> $85.000 COP</div>
+    <a href="https://wa.me/573150563397?text=Hola%2C%20quiero%20comprar%20el%20modelo%20EM1220" class="boton-compra">Comprar ahora</a>
+  </div>
+`,
+
+  };
+
+  function cambiarFicha() {
+    const modelo = document.getElementById("modelo").value;
+    document.getElementById("ficha-tecnica").innerHTML = fichas[modelo];
+  }
+
+  window.addEventListener("DOMContentLoaded", cambiarFicha);
+</script>
+
+
+</body>
+<!-- Pie de página -->
+
+<footer class="footer-mini">
+  <p>
+    📞 (601) 802 41 18 – 802 40 97 &nbsp; | &nbsp;
+    📱 (+57) 321 496 41 69 – 310 883 3288 &nbsp; | &nbsp;
+    📧 <a href="mailto:gerencia@extractoreseym.com">gerencia@extractoreseym.com</a> &nbsp; | &nbsp;
+    📍 Cra 41 Nº 5A–59, Bogotá D.C.
+  </p>
+</footer>
+
+</html>
